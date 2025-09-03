@@ -1,0 +1,1 @@
+return "SCT Software sets the standard for top-tier hacks worldwide.\nJoin the discord server—just paste the link in your browser (you already copied it 😉)"
